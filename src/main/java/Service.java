@@ -18,7 +18,7 @@ public class Service {
         session.close();
     }
 
-    public List<Country> findAll()
+    public static List<Country> findAll()
     {
         Session session = SessionFactoryUtil.getSessionFactory().openSession();
         return session.createQuery("from Country", Country.class).getResultList();
