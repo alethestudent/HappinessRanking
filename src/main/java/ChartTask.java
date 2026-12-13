@@ -35,6 +35,6 @@ class ChartTask
 
         int width = 1000;
         int height = Math.max(600, countries.size() * 25);
-        ChartUtils.saveChartAsPNG(new File("C:\\Users\\Ale\\Desktop"), barChart, width, height);
+        ChartUtils.saveChartAsPNG(new File(outputFilePath), barChart, width, height);
     }
 }
